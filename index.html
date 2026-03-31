@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowUp Studio ✨</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">GlowUp by Haneen ✨</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="tips.html">Tips</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn btn-dark ms-3" onclick="toggleMode()">
+        <i id="modeIcon" class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero d-flex align-items-center text-white text-center">
+  <div class="container">
+    <span class="subtitle fade-in">GlowUp Studio</span>
+    <h1 class="fw-bold hero-title fade-in">Haneen Mahmoud Fekry</h1>
+    <p class="lead fade-in">Engineered beauty, premium styling, and confidence systems for modern women.</p>
+    <div class="d-flex justify-content-center gap-3 mt-4 fade-in hero-buttons">
+      <a href="tips.html" class="btn btn-light btn-lg">Explore Tips</a>
+      <a href="contact.html" class="btn btn-outline-light btn-lg">Book a Session</a>
+    </div>
+    <div class="hero-notes d-flex flex-wrap justify-content-center gap-3 mt-5 fade-in">
+      <span class="glass-chip">Luxury makeovers</span>
+      <span class="glass-chip">Beauty strategy</span>
+      <span class="glass-chip">Studio-crafted identity</span>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5 profile-intro">
+  <div class="row align-items-center gy-4">
+    <div class="col-lg-6">
+      <span class="subtitle">About Haneen</span>
+      <h2 class="section-title">A Premium Studio Built with Precision</h2>
+      <p class="lead">Haneen blends creative direction, beauty intelligence, and polished styling to build a compelling, professional image for every client.</p>
+      <div class="row g-3 mt-4">
+        <div class="col-sm-4">
+          <div class="card feature-card p-4">
+            <h5>Strategic styling</h5>
+            <p>Personalized looks crafted for memorable first impressions.</p>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="card feature-card p-4">
+            <h5>Premium beauty</h5>
+            <p>Skin, makeup and scent systems refined for lasting confidence.</p>
+          </div>
+        </div>
+        <div class="col-sm-4">
+          <div class="card feature-card p-4">
+            <h5>Elegant results</h5>
+            <p>A polished outcome that feels modern, bold, and surprising.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-6 text-center">
+      <div class="card profile-card overflow-hidden mx-auto">
+        <img src="yy.avif" alt="Haneen Mahmoud Fekry" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Showcase -->
+<section class="featured-showcase my-5 position-relative overflow-hidden rounded-5">
+  <div class="showcase-background"></div>
+  <div class="showcase-overlay"></div>
+  <div class="container position-relative py-5 text-white">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <span class="subtitle fade-in">Premium Studio Spotlight</span>
+        <h2 class="section-title fade-in">Luxury Styling for a Bold New You</h2>
+        <p class="lead fade-in">Discover a premium makeover experience with stunning visuals, branded styling, and VIP confidence coaching.</p>
+        <div class="mt-4 fade-in">
+          <a href="contact.html" class="btn btn-light btn-lg me-3">Start Your Makeover</a>
+          <a href="about.html" class="btn btn-outline-light btn-lg">Learn More</a>
+        </div>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block text-center fade-in">
+        <div class="badge-highlight mb-4">New Collection <span class="badge bg-white text-pink">2026</span></div>
+        <img src="https://images.unsplash.com/photo-1517520287167-4bbf64a00d66?auto=format&fit=crop&w=900&q=80" alt="Premium styling" class="rounded-4 showcase-photo shadow-lg">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Carousel Slider -->
+<section class="container my-5">
+  <div id="carouselExample" class="carousel slide rounded-4 shadow" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1400&q=80" class="d-block w-100">
+      </div>
+
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1400&q=80" class="d-block w-100">
+      </div>
+
+      <div class="carousel-item">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1400&q=80" class="d-block w-100">
+      </div>
+
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<!-- Big Gallery -->
+<section class="container my-5">
+  <h2 class="text-center section-title">Big Glow Gallery</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card image-card overflow-hidden">
+        <img src="./uu.webp" />
+        <div class="card-body">
+          <h5>Signature Looks</h5>
+          <p>Elegant styling that feels modern, confident, and refined.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card image-card overflow-hidden">
+        <img src="./ii.webp" alt="Beauty routine" />
+        <div class="card-body">
+          <h5>Beauty Moments</h5>
+          <p>High-end makeup and skin rituals designed for polished results.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card image-card overflow-hidden">
+        <img src="./ooo.jpg" alt="Confidence" />
+        <div class="card-body">
+          <h5>Confidence Vibes</h5>
+          <p>A strong visual identity that communicates effortless glamour.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Signature Services -->
+<section class="container my-5">
+  <h2 class="text-center section-title">Signature Services</h2>
+  <div class="section-divider"></div>
+  <div class="row g-4">
+
+    <div class="col-md-4">
+      <div class="card feature-card p-4 special-card fade-up">
+        <i class="fa-solid fa-shirt fa-2x mb-3"></i>
+        <h5>Style Makeover</h5>
+        <p>Personalized wardrobe edits and outfit plans designed around your lifestyle.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card feature-card p-4 special-card fade-up">
+        <i class="fa-solid fa-spa fa-2x mb-3"></i>
+        <h5>Beauty Secrets</h5>
+        <p>Soft skincare and makeup routines that make your glow last all day.</p>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card feature-card p-4 special-card fade-up">
+        <i class="fa-solid fa-heart fa-2x mb-3"></i>
+        <h5>Confidence Coaching</h5>
+        <p>Boost your self-love with advice, mindset tools, and daily confidence rituals.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- New Services -->
+<section class="container my-5">
+  <h2 class="text-center section-title">New Premium Services</h2>
+  <div class="section-divider"></div>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card feature-card p-4 fade-up">
+        <i class="fa-solid fa-scissors fa-2x mb-3"></i>
+        <h5>Full Styling Session</h5>
+        <p>A complete makeover with outfit planning, color coordination, and accessories.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card feature-card p-4 fade-up">
+        <i class="fa-solid fa-star fa-2x mb-3"></i>
+        <h5>Beauty Masterclass</h5>
+        <p>Learn how to create stunning looks with step-by-step makeup and skincare coaching.</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card feature-card p-4 fade-up">
+        <i class="fa-solid fa-camera fa-2x mb-3"></i>
+        <h5>Photo Shoots</h5>
+        <p>Professional moodboard and lifestyle shoot support to capture your signature style.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Client Favorites -->
+<section class="container my-5">
+  <div class="row align-items-center g-4">
+    <div class="col-lg-6">
+      <div class="card highlight-card p-4 glow fade-up">
+        <h2 class="section-title">Client Favorites</h2>
+        <p>These are the services clients love the most — designed to make your image powerful, feminine, and unforgettable.</p>
+        <ul class="special-list">
+          <li><i class="fa-solid fa-check me-2"></i>Complete seasonal styling packages</li>
+          <li><i class="fa-solid fa-check me-2"></i>Glow-up beauty programs with weekly tips</li>
+          <li><i class="fa-solid fa-check me-2"></i>Confidence sessions for great first impressions</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card image-card overflow-hidden fade-up">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?auto=format&fit=crop&w=1400&q=80" alt="Premium services" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Haneen -->
+<section class="container my-5">
+  <h2 class="text-center mb-4">Why Haneen's GlowUp?</h2>
+  <div class="row g-4 align-items-center">
+    <div class="col-lg-6">
+      <p class="lead">This site is more than a page — it is Haneen Mahmoud Fekry's personal creative hub for style, beauty, and confidence.</p>
+      <ul class="list-unstyled special-list">
+        <li><i class="fa-solid fa-gem me-2"></i>Unique fashion guidance with a modern twist</li>
+        <li><i class="fa-solid fa-magic-wand-sparkles me-2"></i>Beauty tips that are simple and glowing</li>
+        <li><i class="fa-solid fa-users me-2"></i>Boosting confidence with supportive advice</li>
+      </ul>
+    </div>
+    <div class="col-lg-6">
+      <div class="card p-4 highlight-card special-card">
+        <h5>Big. Bright. Personal.</h5>
+        <p>Every detail is tailored to make the website feel premium, bold, and unforgettable — just like your style.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Call To Action -->
+<section class="container my-5">
+  <div class="cta-section text-center p-5 shadow-sm">
+    <h2>Ready to Glow Up with Haneen?</h2>
+    <p class="mb-4">Join the journey and start your signature look today.</p>
+    <a href="contact.html" class="btn btn-light btn-lg">Contact Now</a>
+  </div>
+</section>
+
+<!-- Back to Top Button -->
+<button id="topBtn" onclick="topFunction()">⬆</button>
+
+<!-- Footer -->
+<footer class="text-center p-4 footer-section">
+  <p>© 2026 GlowUp Studio 💖</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js"></script>
+</body>
+</html>

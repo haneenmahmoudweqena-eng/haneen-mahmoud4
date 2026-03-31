@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact GlowUp</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">GlowUp by Haneen ✨</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="tips.html">Tips</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn btn-dark ms-3" onclick="toggleMode()">
+        <i id="modeIcon" class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero contact-hero">
+  <div class="container text-center text-white py-5">
+    <span class="subtitle fade-in">Contact Haneen</span>
+    <h1 class="page-title fade-in">Let's Build Your Glow</h1>
+    <p class="lead fade-in">Send a message for a big, beautiful makeover and premium support.</p>
+  </div>
+</section>
+
+<div class="container my-5">
+  <div class="row g-4 align-items-center">
+    <div class="col-lg-6">
+      <div class="card p-4 shadow-sm">
+        <h2 class="section-title">Send Your Request</h2>
+        <form onsubmit="return validateForm()">
+          <input id="name" name="name" class="form-control mb-3 form-control-lg" placeholder="Your Name">
+          <input id="email" name="email" type="email" class="form-control mb-3 form-control-lg" placeholder="Your Email">
+          <textarea id="message" name="message" class="form-control mb-3 form-control-lg" rows="6" placeholder="Your Message"></textarea>
+          <button class="btn btn-primary btn-lg w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="row g-4">
+        <div class="col-12">
+          <div class="card info-card p-4">
+            <h4>Connect with Haneen</h4>
+            <p>Work with a premium stylist who builds confident, memorable looks backed by professional structure.</p>
+            <p><strong>Phone:</strong> +20 123 456 789</p>
+            <p><strong>Email:</strong> contact@glowup.com</p>
+            <p><strong>Hours:</strong> Mon - Fri, 9am - 6pm</p>
+          </div>
+        </div>
+        <div class="col-12">
+          <div class="card image-card overflow-hidden">
+            <img src="sss.avif" alt="Contact support" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="container my-5">
+    <div class="card p-4 highlight-card fade-up">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h2 class="section-title">Concierge Styling</h2>
+          <p class="lead">This is a high-touch service for clients who expect flawless presentation, thoughtful planning, and standout results.</p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="contact.html" class="btn btn-primary btn-lg">Book a Call</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer class="text-center p-4 footer-section">
+  <p>© 2026 GlowUp Studio 💖</p>
+</footer>
+
+<script src="./script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

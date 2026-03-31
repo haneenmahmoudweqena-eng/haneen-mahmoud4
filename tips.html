@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GlowUp Tips</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">GlowUp by Haneen ✨</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="tips.html">Tips</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <button class="btn btn-dark ms-3" onclick="toggleMode()">
+        <i id="modeIcon" class="fa-solid fa-moon"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero tips-hero">
+  <div class="container text-center text-white py-5">
+    <span class="subtitle fade-in">Glow Tips</span>
+    <h1 class="page-title fade-in">Big Beauty & Style Advice</h1>
+    <p class="lead fade-in">A large collection of stylish tips wrapped in soft lavender and pink energy.</p>
+  </div>
+</section>
+
+<div class="container my-5">
+  <div class="text-center mb-5">
+    <h2 class="section-title">GlowUp Tip Categories</h2>
+    <p class="lead mx-auto" style="max-width: 760px;">Organized advice for every style moment: perfume, calm, skincare, and makeup. Every section is polished, clear, and paired with distinct visuals.</p>
+  </div>
+
+  <section class="mb-5">
+    <h3 class="section-title text-center">Perfume Picks</h3>
+    <div class="section-divider"></div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./اا.avif" alt="Luxury perfume" />
+          <div class="card-body">
+            <h5>Signature Scent</h5>
+            <p>Choose a fragrance with depth, warmth, and a memorable finish.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./22.avif" alt="Perfume layering" />
+          <div class="card-body">
+            <h5>Scent Layering</h5>
+            <p>Layer body mist, perfume, and oil for a polished scent that lasts all day.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <h3 class="section-title text-center">Relax & Calm</h3>
+    <div class="section-divider"></div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./33.avif" alt="Spa relaxation" />
+          <div class="card-body">
+            <h5>Calm Ritual</h5>
+            <p>Create a quiet setting with candles, soft music, and warm textures for instant calm.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./44.avif" alt="Relaxed evening" />
+          <div class="card-body">
+            <h5>Evening Preparation</h5>
+            <p>Use soothing scents and a simple routine before bed for refreshed morning skin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <h3 class="section-title text-center">Skin Care Essentials</h3>
+    <div class="section-divider"></div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./55.avif" alt="Hydrating skincare" />
+          <div class="card-body">
+            <h5>Hydration Glow</h5>
+            <p>Use a rich serum and moisturizer to keep skin soft, smooth, and luminous.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./66.avif" alt="Skincare routine" />
+          <div class="card-body">
+            <h5>Reset Essentials</h5>
+            <p>Select a gentle cleanser, quick mask, and SPF to protect your polished skin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mb-5">
+    <h3 class="section-title text-center">Makeup Magic</h3>
+    <div class="section-divider"></div>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./99.jpg" alt="Daytime makeup" />
+          <div class="card-body">
+            <h5>Daytime Glow</h5>
+            <p>Choose luminous foundation, soft pink blush, and subtle liner for a refined look.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card tip-card overflow-hidden fade-up">
+          <img src="./qq.avif" alt="Evening glamour" />
+          <div class="card-body">
+            <h5>Night Glam</h5>
+            <p>Add eyeliner, highlighter, and a strong lip shade for an elegant evening finish.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="text-center my-5">
+    <a href="contact.html" class="btn btn-primary btn-lg">Book Your GlowUp Session</a>
+  </div>
+</div>
+
+<footer class="text-center p-4 footer-section">
+  <p>© 2026 GlowUp Studio 💖</p>
+</footer>
+
+<script src="./script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
